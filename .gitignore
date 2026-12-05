@@ -30,6 +30,7 @@ dotnet-uninstall-debian-packages.sh
 /**/.vscode/
 
 # Project Rider IDE files
+.idea/
 .idea.powershell/
 
 # Ignore executables
@@ -96,6 +97,7 @@ test/tools/Modules/SelfSignedCertificate/
 
 # BenchmarkDotNet artifacts
 test/perf/BenchmarkDotNet.Artifacts/
+test/perf/linetrace/LineTrace.Artifacts/
 
 # Test generated module
 test/tools/Modules/Microsoft.PowerShell.NamedPipeConnection/
